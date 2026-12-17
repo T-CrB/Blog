@@ -156,6 +156,13 @@ button { color: inherit; }
 .page-hero h1 em { display: inline-block; font-family: 'Playfair Display', Georgia, serif; font-weight: 500; }
 .page-hero-meta { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 14px; color: var(--ink-soft); font-family: 'DM Mono', monospace; font-size: .66rem; }
 
+.list-hero h1 { font-size: clamp(1.375rem, 2.5vw, 1.875rem); line-height: 1.35; }
+.blog-list .article-card h2, .project-card h2, .lab-card h2 {
+  font-size: clamp(1.125rem, 1.7vw, 1.25rem);
+  line-height: 1.4;
+  letter-spacing: -.025em;
+}
+
 /* Blog page */
 .blog-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 18px; margin-bottom: 34px; }
 .filter-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -169,7 +176,6 @@ button { color: inherit; }
 .blog-list .article-card:first-child { grid-column: span 2; }
 .blog-list .article-card:first-child .article-card-link { grid-template-columns: 53% 47%; }
 .blog-list .article-card:first-child .article-visual { min-height: 320px; }
-.blog-list .article-card:first-child h2 { font-size: clamp(1.8rem, 3vw, 3.2rem); }
 .no-results { display: none; padding: 60px 0; color: var(--ink-soft); text-align: center; }
 
 /* Article */
@@ -207,7 +213,7 @@ button { color: inherit; }
 .project-card { display: grid; grid-template-columns: 90px minmax(220px, .8fr) 1.4fr 100px; align-items: center; gap: 30px; padding: 26px 0; border-bottom: 1px solid var(--line); transition: padding .2s ease; }
 .project-card:hover { padding-inline: 16px; background: var(--white); }
 .project-number { color: var(--ink-soft); font-family: 'DM Mono', monospace; font-size: .68rem; }
-.project-card h2 { margin: 0; font-size: 1.65rem; line-height: 1; letter-spacing: -.07em; }
+.project-card h2 { margin: 0; }
 .project-card p { margin: 0; color: var(--ink-soft); font-size: .82rem; line-height: 1.7; }
 .project-card .project-type { color: var(--coral); font-size: .59rem; }
 .project-year { color: var(--ink-soft); font-family: 'DM Mono', monospace; font-size: .65rem; text-align: right; }
@@ -220,7 +226,7 @@ button { color: inherit; }
 .lab-card:nth-child(2) .lab-visual { background: var(--blue-soft); color: var(--blue); }
 .lab-card:nth-child(3) .lab-visual { background: var(--green-soft); color: var(--green); }
 .lab-number { position: absolute; align-self: flex-start; color: currentColor; font-family: 'DM Mono', monospace; font-size: .62rem; font-style: normal; }
-.lab-card h2 { margin: 0 0 8px; font-size: 1.4rem; letter-spacing: -.06em; }
+.lab-card h2 { margin: 0 0 8px; }
 .lab-card p { margin: 0; color: var(--ink-soft); font-size: .8rem; line-height: 1.7; }
 .lab-bottom { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 30px; }
 .lab-status { color: var(--ink-soft); font-size: .58rem; }
@@ -306,7 +312,6 @@ button { color: inherit; }
   .article-body blockquote { font-size: 1.35rem; }
   .article-cover { min-height: 210px; }
   .project-card { grid-template-columns: 40px 1fr 55px; gap: 12px; }
-  .project-card h2 { font-size: 1.35rem; }
   .project-card p { font-size: .78rem; }
   .lab-grid { grid-template-columns: 1fr; }
   .lab-card { min-height: 260px; }
