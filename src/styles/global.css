@@ -92,14 +92,13 @@ button { color: inherit; }
 .article-card:hover .arrow-link span, .project-card:hover .arrow-link span { transform: translate(3px, -3px); }
 
 /* Homepage */
-.hero { position: relative; padding: 104px 0 96px; overflow: hidden; }
+.hero { position: relative; padding: clamp(32px, 5vw, 64px) 0; overflow: hidden; }
 .hero::before { content: ''; position: absolute; z-index: -1; width: 520px; height: 520px; top: -260px; right: -150px; border-radius: 50%; background: radial-gradient(circle, rgba(230, 111, 79, .18), rgba(230, 111, 79, 0) 68%); }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(320px, .85fr); align-items: center; gap: 80px; }
 .eyebrow { display: inline-flex; align-items: center; gap: 10px; color: var(--coral); }
 .eyebrow::before { content: ''; width: 32px; height: 1px; background: currentColor; }
-.hero h1 { max-width: 780px; margin: 22px 0 26px; font-size: clamp(3.5rem, 7.5vw, 7.2rem); line-height: .97; letter-spacing: -.085em; font-weight: 700; }
-.hero h1 em { display: block; color: var(--coral); font-family: 'Playfair Display', Georgia, serif; font-weight: 500; letter-spacing: -.07em; }
-.hero-copy { max-width: 520px; margin: 0 0 32px; color: var(--ink-soft); font-size: 1.06rem; line-height: 1.85; }
+.hero h1 { max-width: 780px; margin: 14px 0 22px; font-size: clamp(2rem, 5vw, 3.75rem); line-height: 1.18; letter-spacing: -.035em; font-weight: 700; }
+.hero h1 em { display: block; color: var(--coral); font-family: 'Playfair Display', Georgia, serif; font-weight: 500; letter-spacing: -.03em; }
 .hero-note { display: flex; align-items: center; gap: 9px; margin-top: 30px; color: var(--ink-soft); font-family: 'DM Mono', monospace; font-size: .68rem; }
 .status-dot { width: 8px; height: 8px; border-radius: 50%; background: #71a46e; box-shadow: 0 0 0 5px rgba(113, 164, 110, .15); }
 .profile-card { position: relative; padding: 26px; border: 1px solid var(--line-strong); background: var(--white); box-shadow: var(--shadow); transform: rotate(2deg); }
@@ -151,12 +150,11 @@ button { color: inherit; }
 .home-cta p { max-width: 390px; margin: 0; color: var(--ink-soft); font-size: .85rem; }
 
 /* Page hero */
-.page-hero { padding: 88px 0 56px; border-bottom: 1px solid var(--line); }
-.page-hero .eyebrow { margin-bottom: 18px; }
-.page-hero h1 { max-width: 800px; margin: 0; font-size: clamp(3.2rem, 7vw, 6.8rem); line-height: .95; letter-spacing: -.09em; }
-.page-hero h1 em { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; letter-spacing: -.07em; }
-.page-hero p { max-width: 550px; margin: 25px 0 0; color: var(--ink-soft); font-size: 1rem; line-height: 1.8; }
-.page-hero-meta { display: flex; flex-wrap: wrap; gap: 10px 32px; margin-top: 28px; color: var(--ink-soft); font-family: 'DM Mono', monospace; font-size: .66rem; }
+.page-hero { padding: clamp(26px, 4vw, 48px) 0 clamp(22px, 3vw, 36px); border-bottom: 1px solid var(--line); }
+.page-hero .eyebrow { margin-bottom: 10px; }
+.page-hero h1 { margin: 0; font-size: clamp(1.625rem, 3.6vw, 2.75rem); line-height: 1.25; letter-spacing: -.025em; text-wrap: balance; }
+.page-hero h1 em { display: inline-block; font-family: 'Playfair Display', Georgia, serif; font-weight: 500; }
+.page-hero-meta { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 14px; color: var(--ink-soft); font-family: 'DM Mono', monospace; font-size: .66rem; }
 
 /* Blog page */
 .blog-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 18px; margin-bottom: 34px; }
@@ -175,11 +173,10 @@ button { color: inherit; }
 .no-results { display: none; padding: 60px 0; color: var(--ink-soft); text-align: center; }
 
 /* Article */
-.article-hero { padding: 82px 0 54px; }
+.article-hero { padding: clamp(28px, 4vw, 48px) 0 28px; }
 .article-hero-inner { max-width: 900px; }
 .article-hero .article-meta { display: flex; gap: 18px; color: var(--ink-soft); }
-.article-hero h1 { max-width: 920px; margin: 24px 0; font-size: clamp(3rem, 7vw, 6.2rem); line-height: .95; letter-spacing: -.095em; }
-.article-hero .lede { max-width: 680px; margin: 0; color: var(--ink-soft); font-size: 1.12rem; line-height: 1.8; }
+.article-hero h1 { margin: 14px 0 0; font-size: clamp(1.75rem, 4vw, 3rem); line-height: 1.25; letter-spacing: -.025em; text-wrap: balance; }
 .article-layout { display: grid; grid-template-columns: minmax(0, 720px) 170px; justify-content: space-between; gap: 70px; padding-bottom: 90px; }
 .article-cover { position: relative; min-height: 260px; margin-bottom: 58px; padding: 28px; overflow: hidden; background: var(--coral-soft); color: var(--coral); }
 .article-cover.accent-blue { background: var(--blue-soft); color: var(--blue); }
@@ -260,7 +257,6 @@ button { color: inherit; }
 @media (max-width: 900px) {
   .site-shell { width: min(100% - 40px, 720px); }
   .hero-grid, .about-grid { grid-template-columns: 1fr; gap: 56px; }
-  .hero { padding-top: 78px; }
   .profile-card { max-width: 460px; margin-left: auto; }
   .about-grid { gap: 44px; }
   .about-profile { display: flex; align-items: flex-end; justify-content: space-between; gap: 30px; }
@@ -285,9 +281,6 @@ button { color: inherit; }
   .mobile-menu a span { color: var(--coral); font-family: 'DM Mono', monospace; font-size: .62rem; }
   .mobile-menu a.active { color: var(--coral); }
   .mobile-menu .mobile-email { border-bottom: 0; color: var(--ink-soft); font-family: 'DM Mono', monospace; font-size: .68rem; }
-  .hero { padding: 68px 0 70px; }
-  .hero h1 { font-size: clamp(3rem, 15vw, 5.5rem); }
-  .hero-copy { font-size: .96rem; }
   .profile-card { transform: none; }
   .section-heading { display: block; }
   .section-heading p { margin-top: 18px; }
@@ -306,13 +299,9 @@ button { color: inherit; }
   .project-row .project-type { grid-column: 1; }
   .home-cta { display: block; }
   .home-cta p { margin: 18px 0 24px; }
-  .page-hero { padding: 64px 0 42px; }
-  .page-hero h1 { font-size: clamp(3rem, 15vw, 5.6rem); }
   .blog-toolbar { display: block; }
   .search-box { margin-top: 18px; }
   .search-box input { width: 100%; }
-  .article-hero { padding-top: 60px; }
-  .article-hero h1 { font-size: clamp(2.9rem, 14vw, 5.1rem); }
   .article-body { font-size: 1.08rem; }
   .article-body blockquote { font-size: 1.35rem; }
   .article-cover { min-height: 210px; }
